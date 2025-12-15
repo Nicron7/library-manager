@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "outDir": "dist",
+    "rootDir": ".",
+    "baseUrl": ".",
+    "paths": {
+      "@domain/*": ["domain/src/*"]
+    }
+  },
+  "include": ["domain", "apps"],
+  "exclude": ["node_modules", "dist"]
+}
